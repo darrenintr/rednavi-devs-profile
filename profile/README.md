@@ -6,7 +6,7 @@ Originally designed and built by **[@Helemen7](https://github.com/Helemen7)**, m
 
 ### Core Repositories
 - **RedNavi** — Kernel driver, Metal runtime, and custom shader translator (`rn_air2spirv`).
-- **RedNavi-Monitor** — Real-time telemetry and monitoring utility.
+- **[RedNavi-Monitor](https://github.com/rednavi-devs/RedNavi-Monitor)** — Real-time telemetry and monitoring utility.
 
 ### Community & Contributing
 - **Discord:** [Join our Discord server](https://discord.gg/7G3bVnKgQM) for development updates, hardware testing, and questions.
